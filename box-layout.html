@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box1 {
+            height: 100%;
+            width: 100%;
+            background-color: rgb(193, 135, 34);
+        }
+
+        .box2 {
+            height: 100%;
+            background-color: rgb(1, 84, 84);
+            width: 100%;
+        }
+
+        .box3 {
+            height: 100%;
+            background-color: rgb(242, 230, 7);
+
+            width: 100%;
+        }
+
+        .box4 {
+            height: 100%;
+            background-color: rgb(229, 204, 144);
+
+            width: 100%;
+        }
+
+        .box5 {
+            height: 100%;
+            background-color: rgb(151, 152, 160);
+
+            width: 100%;
+        }
+
+        .box6 {
+            height: 100%;
+            background-color: rgb(1, 84, 84);
+
+            width: 100%;
+        }
+
+        .box7 {
+            height: 100%;
+            background-color: rgb(236, 96, 161);
+
+            width: 100%;
+        }
+
+        .box8 {
+            height: 100%;
+            background-color: rgb(1, 84, 84);
+
+            width: 100%;
+        }
+
+        .box9 {
+            height: 100%;
+            background-color: rgba(1, 84, 29, 0.577);
+
+            width: 100%;
+        }
+
+        .box10 {
+            height: 100%;
+            background-color: rgb(36, 235, 43);
+
+            width: 100%;
+        }
+
+        .col1 {
+            display: flex;
+            width: 100%;
+            height: 20vh;
+            background-color: rgb(225, 17, 17);
+        }
+
+        .col2 {
+            display: flex;
+            width: 100%;
+            height: 20vh;
+            background-color: rgb(228, 71, 71);
+        }
+
+        .col3 {
+            width: 100%;
+            height: 20vh;
+            display: flex;
+
+            background-color: rgb(128, 61, 61);
+        }
+
+        .col4 {
+            width: 100%;
+            display: flex;
+            height: 20vh;
+            background-color: rgb(84, 37, 37);
+        }
+
+        .col5 {
+            width: 100%;
+            display: flex;
+            height: 20vh;
+            background-color: rgb(52, 223, 103);
+        }
+
+        .col6 {
+            width: 100%;
+            display: flex;
+            height: 20vh;
+            background-color: rgb(166, 194, 45);
+        }
+
+        .col7 {
+            width: 100%;
+            display: flex;
+            height: 20vh;
+            background-color: rgb(68, 53, 181);
+        }
+
+        .col8 {
+            width: 100%;
+            display: flex;
+            height: 20vh;
+            background-color: rgb(132, 126, 126);
+        }
+
+        .col9 {
+            width: 100%;
+            display: flex;
+            height: 20vh;
+            background-color: rgb(198, 51, 144);
+        }
+
+        .col10 {
+            width: 100%;
+            display: flex;
+            height: 20vh;
+            background-color: rgb(92, 8, 8);
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <script>
+        let promptVal = prompt('Enter a number between 1 and 10');
+
+        for (let i = 1; i <= promptVal; i++) {
+
+            let boxDiv = '';
+
+            for (let j = 1; j <= i; j++) {
+
+                boxDiv += `<div class="box${j}"></div>`;
+
+            }
+
+            document.write(`<div class="col${i}">${boxDiv}</div>`);
+        }
+    </script>
+</body>
+
+</html>
